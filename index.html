@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#76004f">
+  <title>A Little Surprise for my lovee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <button class="back-btn" id="backBtn" hidden>← BACK</button>
+
+  <main>
+    <section class="screen active" id="home">
+      <p class="eyebrow">A LITTLE SOMETHING FOR</p>
+      <h1 class="script">Rosiii</h1>
+      <p class="subtitle">I made this little space just for you ♡</p>
+      <div class="polaroid-wall">
+        <figure class="polaroid tilt-left"><img src="assets/photos/image 1.jpeg" alt="Foto kenangan 1"><figcaption>sweet memory</figcaption></figure>
+        <figure class="polaroid tilt-right"><img src="assets/photos/image 2.jpeg" alt="Foto kenangan 2"><figcaption>little moments</figcaption></figure>
+        <figure class="polaroid tilt-left lower"><img src="assets/photos/image 3.jpeg" alt="Foto kenangan 3"><figcaption>with you</figcaption></figure>
+        <figure class="polaroid tilt-right lower"><img src="assets/photos/image 4.jpeg" alt="Foto kenangan 4"><figcaption>♡</figcaption></figure>
+      </div>
+      <button class="primary-btn" data-go="surprises">Open your surprise ✦</button>
+    </section>
+
+    <section class="screen" id="surprises">
+      <p class="eyebrow">MADE WITH LOVE</p>
+      <h2 class="script">Choose the Surprise</h2>
+      <div class="surprise-grid">
+        <button class="surprise" data-go="memories"><span>📷</span><b>Memories</b><small>our little moments</small></button>
+        <button class="surprise" data-go="letter"><span>💌</span><b>A Letter</b><small>words for you</small></button>
+        <button class="surprise" data-go="music"><span>💿</span><b>Our Song</b><small>press play</small></button>
+        <button class="surprise" data-go="envelope"><span>🎁</span><b>One More</b><small>open the gift</small></button>
+      </div>
+    </section>
+
+    <section class="screen" id="memories">
+      <h2 class="script">Little Memories</h2>
+      <p class="subtitle">Some moments deserve to be kept forever.</p>
+      <div class="memory-grid">
+        <img src="assets/photos/image 1.jpeg" alt="Kenangan 1">
+        <img src="assets/photos/image 2.jpeg" alt="Kenangan 2">
+        <img src="assets/photos/image 3.jpeg" alt="Kenangan 3">
+        <img src="assets/photos/image 4.jpeg" alt="Kenangan 4">
+        <img src="assets/photos/image 5.jpeg" alt="Kenangan 5">
+        <img src="assets/photos/image 6.jpeg" alt="Kenangan 6">
+        <img src="assets/photos/image.7.jpeg" alt="Kenangan 7">
+        <img src="assets/photos/image.8.jpeg" alt="Kenangan 8">
+        <img src="assets/photos/image.9.jpeg" alt="Kenangan 9">
+        <img src="assets/photos/image.10.jpeg" alt="Kenangan 10">
+    </section>
+
+    <section class="screen" id="letter">
+      <h2 class="script">From My Heart</h2>
+      <article class="letter-card">
+        <span class="rose">🌹</span>
+        <p>Dear ociii love,</p>
+        <p>Aku membuat halaman kecil ini sebagai cara sederhana untuk menyimpan momen dan menyampaikan sesuatu yang mungkin tidak selalu mudah diucapkan.</p>
+        <p>Terima kasih sudah menjadi bagian dari cerita yang berharga. Semoga setiap hari membawa alasan baru untuk tersenyum.</p>
+        <p class="signature">With love ♡</p>
+      </article>
+    </section>
+
+    <section class="screen" id="music">
+      <h2 class="script">A Song For You</h2>
+      <div class="record-wrap"><div class="record"><span>♫</span></div></div>
+      <p class="subtitle">A little soundtrack for this moment</p>
+      <audio id="audio" controls loop>
+        <source src="assets/photos/lagu mp3.mp3">
+        Browser kamu tidak mendukung audio.
+      </audio>
+      <p class="hint">Tambahkan file musik milikmu dengan nama <b>song.mp3</b> ke folder assets/music.</p>
+    </section>
+
+    <section class="screen" id="envelope">
+      <h2 class="script">Press the Envelope</h2>
+      <p class="subtitle">There is one last message for you.</p>
+      <button class="envelope" id="openEnvelope" aria-label="Buka amplop">
+        <span class="envelope-flap"></span><span class="envelope-heart">♥</span>
+      </button>
+      <article class="final-note" id="finalNote" hidden>
+        <h3>For Rosi ♡</h3>
+        <p>Semoga hal-hal baik selalu menemukan jalan menuju kamu. Jangan lupa, kamu pantas mendapatkan banyak kebahagiaan.</p>
+        <p class="signature">This little surprise is yours.</p>
+      </article>
+    </section>
+  </main>
+  <footer>made with Nals</footer>
+  <script src="script.js"></script>
+</body>
+</html>
